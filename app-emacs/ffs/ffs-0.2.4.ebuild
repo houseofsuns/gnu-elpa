@@ -12,7 +12,7 @@ inherit g-sorcery gs-elpa
 
 DESCRIPTION="Form feed-separated plain text presentations"
 
-HOMEPAGE="https://git.kelar.org/~bandali/ffs"
+HOMEPAGE="https://www.shemshak.org/~amin/ffs"
 SRC_URI="${REPO_URI}${REALNAME}-${PV}.${SUFFIX}"
 
 SLOT="0"
