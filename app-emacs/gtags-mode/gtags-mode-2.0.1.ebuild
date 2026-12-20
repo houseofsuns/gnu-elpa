@@ -10,7 +10,7 @@ DIGEST_SOURCES="yes"
 
 inherit g-sorcery gs-elpa
 
-DESCRIPTION="GNU Global integration with xref, project and imenu."
+DESCRIPTION="GNU Global integration with xref, project and imenu"
 
 HOMEPAGE="https://github.com/Ergus/gtags-mode"
 SRC_URI="${REPO_URI}${REALNAME}-${PV}.${SUFFIX}"
